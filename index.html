@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarush Khadka — Student Developer &amp; Creative Technologist</title>
+  <meta
+    name="description"
+    content="Portfolio of Aarush Khadka — a student exploring technology, entrepreneurship, programming, and creative problem-solving across web and mobile."
+  />
+  <meta name="theme-color" content="#141413" />
+
+  <!-- Minimal geometric SVG favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141413'/%3E%3Crect x='12' y='12' width='40' height='40' fill='none' stroke='%23F4F2ED' stroke-width='2'/%3E%3Ccircle cx='44' cy='20' r='5' fill='%23FF4D00'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Space Grotesk, DM Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Minimal Fixed Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Aarush Khadka — Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">AARUSH KHADKA</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" data-section="about">
+          <span class="nav-index">01</span>About
+        </a>
+        <a href="#skills" class="nav-link" data-section="skills">
+          <span class="nav-index">02</span>Skills
+        </a>
+        <a href="#projects" class="nav-link" data-section="projects">
+          <span class="nav-index">03</span>Projects
+        </a>
+        <a href="#contact" class="nav-link" data-section="contact">
+          <span class="nav-index">04</span>Contact
+        </a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner container">
+      <div class="mobile-drawer-meta">
+        <span class="mono-label">NAVIGATION</span>
+        <span class="mono-label">PORTFOLIO / 2026</span>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link">
+          <span class="mobile-nav-num">01</span>
+          <span>About</span>
+        </a>
+        <a href="#skills" class="mobile-nav-link">
+          <span class="mobile-nav-num">02</span>
+          <span>Skills</span>
+        </a>
+        <a href="#projects" class="mobile-nav-link">
+          <span class="mobile-nav-num">03</span>
+          <span>Projects</span>
+        </a>
+        <a href="#contact" class="mobile-nav-link">
+          <span class="mobile-nav-num">04</span>
+          <span>Contact</span>
+        </a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p class="mono-label">OPEN TO COLLABORATION &amp; NEW IDEAS</p>
+        <a href="mailto:aarushkhadka35@gmail.com" class="mobile-drawer-email">aarushkhadka35@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono-label">STUDENT DEVELOPER &amp; BUILDER</span>
+            <span class="eyebrow-divider" aria-hidden="true">/</span>
+            <span class="mono-label">TECH &amp; ENTREPRENEURSHIP</span>
+          </div>
+
+          <h1 class="hero-heading reveal" id="hero-heading">
+            I&rsquo;m Aarush<br />
+            Khadka<span class="accent-dot">.</span>
+          </h1>
+
+          <p class="hero-intro reveal">
+            Designing and building thoughtful digital products at the intersection of
+            <strong>technology</strong>, <strong>creativity</strong>, and
+            <strong>software development</strong>. Focused on turning raw concepts into clean,
+            functional experiences for the web and mobile.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 10H15M15 10L10.5 5.5M15 10L10.5 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-telemetry reveal" aria-label="Profile overview">
+            <div class="telemetry-item">
+              <span class="mono-label">DISCIPLINE</span>
+              <span class="telemetry-value">Web &amp; Mobile Apps</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="mono-label">CORE STACK</span>
+              <span class="telemetry-value">JS / Python / Flutter</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="mono-label">AVAILABILITY</span>
+              <span class="telemetry-value">2026 &mdash; Active</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unique Decorative Geometric Editorial Composition (No personal photo) -->
+        <aside class="hero-artwork reveal" aria-hidden="true">
+          <div class="artwork-frame" id="hero-artwork">
+            <div class="artwork-header">
+              <span class="mono-label">FIG. 01 &mdash; SYSTEM ARCHITECTURE</span>
+              <span class="mono-label" id="cursor-coords">X: 220 &bull; Y: 220</span>
+            </div>
+
+            <svg
+              class="geometric-svg"
+              viewBox="0 0 440 440"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Outer structural frame & tick marks -->
+              <rect x="20" y="20" width="400" height="400" stroke="#141413" stroke-opacity="0.16" stroke-width="1" />
+              <line x1="220" y1="20" x2="220" y2="420" stroke="#141413" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 4" />
+              <line x1="20" y1="220" x2="420" y2="220" stroke="#141413" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 4" />
+
+              <!-- Corner registration marks -->
+              <path d="M20 38V20H38" stroke="#141413" stroke-width="1.5" />
+              <path d="M402 20H420V38" stroke="#141413" stroke-width="1.5" />
+              <path d="M20 402V420H38" stroke="#141413" stroke-width="1.5" />
+              <path d="M402 420H420V402" stroke="#141413" stroke-width="1.5" />
+
+              <!-- Concentric editorial rings -->
+              <circle cx="220" cy="220" r="158" stroke="#141413" stroke-opacity="0.22" stroke-width="1" />
+              <circle class="ring-rotate-slow" cx="220" cy="220" r="124" stroke="#141413" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="10 6" />
+              <circle cx="220" cy="220" r="84" stroke="#141413" stroke-opacity="0.18" stroke-width="1" />
+
+              <!-- Architectural diagonal & isometric intersection -->
+              <polygon points="220,74 346,147 346,293 220,366 94,293 94,147" stroke="#141413" stroke-opacity="0.35" stroke-width="1" />
+              <line x1="94" y1="147" x2="346" y2="293" stroke="#141413" stroke-opacity="0.15" stroke-width="1" />
+              <line x1="346" y1="147" x2="94" y2="293" stroke="#141413" stroke-opacity="0.15" stroke-width="1" />
+
+              <!-- Solid charcoal sculptural block -->
+              <rect x="172" y="172" width="96" height="96" stroke="#141413" stroke-width="1.5" fill="#F4F2ED" />
+              <line x1="172" y1="268" x2="268" y2="172" stroke="#141413" stroke-width="1.2" />
+
+              <!-- Electric orange focal elements -->
+              <g id="hero-reticle" class="reticle-group">
+                <circle cx="220" cy="220" r="26" stroke="#FF4D00" stroke-width="1.5" />
+                <circle cx="220" cy="220" r="7" fill="#FF4D00" />
+                <line x1="220" y1="184" x2="220" y2="198" stroke="#FF4D00" stroke-width="1.5" />
+                <line x1="220" y1="242" x2="220" y2="256" stroke="#FF4D00" stroke-width="1.5" />
+                <line x1="184" y1="220" x2="198" y2="220" stroke="#FF4D00" stroke-width="1.5" />
+                <line x1="242" y1="220" x2="256" y2="220" stroke="#FF4D00" stroke-width="1.5" />
+              </g>
+
+              <!-- Orbiting precision node -->
+              <g class="orbit-node">
+                <circle cx="344" cy="220" r="5" fill="#141413" />
+                <circle cx="344" cy="220" r="10" stroke="#FF4D00" stroke-width="1.2" />
+              </g>
+
+              <!-- Editorial monogram mark -->
+              <text x="36" y="404" fill="#141413" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="0.12em">
+                AK / CREATIVE DEV
+              </text>
+              <text x="328" y="46" fill="#FF4D00" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="0.1em">
+                VER. 2026
+              </text>
+            </svg>
+
+            <div class="artwork-footer">
+              <span>PRECISION</span>
+              <span>STRUCTURE</span>
+              <span>CLARITY</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-num">01</span>
+            <span class="mono-label">ABOUT ME</span>
+          </div>
+          <h2 class="section-title" id="about-heading">
+            Curiosity backed by code and entrepreneurial thinking.
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-aside reveal">
+            <p class="about-quote">
+              &ldquo;Good software feels effortless because every decision underneath it was
+              deliberate.&rdquo;
+            </p>
+            <div class="about-meta-list">
+              <div class="meta-row">
+                <span class="mono-label">STATUS</span>
+                <span>Student &amp; Independent Builder</span>
+              </div>
+              <div class="meta-row">
+                <span class="mono-label">INTERESTS</span>
+                <span>Tech, Startups, Product Design</span>
+              </div>
+              <div class="meta-row">
+                <span class="mono-label">MINDSET</span>
+                <span>Learn fast, ship cleanly</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-body reveal">
+            <p class="lead-paragraph">
+              I&rsquo;m Aarush Khadka, a student deeply driven by technology, entrepreneurship,
+              programming, and creative problem-solving.
+            </p>
+            <p>
+              What excites me most about building software isn&rsquo;t just writing code &mdash;
+              it&rsquo;s spotting real-world friction and crafting solutions that feel sharp,
+              useful, and human. Whether I&rsquo;m structuring responsive web interfaces, writing
+              Python scripts, or prototyping cross-platform apps in Flutter, I care equally about
+              clean engineering and thoughtful design.
+            </p>
+            <p>
+              Right now, I&rsquo;m focused on sharpening my technical fundamentals, exploring
+              product ideas from concept to prototype, and collaborating on ambitious projects that
+              push my skills forward.
+            </p>
+
+            <div class="pillars-grid">
+              <article class="pillar-card">
+                <span class="pillar-index">A</span>
+                <h3>Technology &amp; Code</h3>
+                <p>Building strong foundations across front-end interfaces, scripting, and mobile development.</p>
+              </article>
+              <article class="pillar-card">
+                <span class="pillar-index">B</span>
+                <h3>Entrepreneurship</h3>
+                <p>Approaching ideas with a founder&rsquo;s lens &mdash; validating value, usability, and impact.</p>
+              </article>
+              <article class="pillar-card">
+                <span class="pillar-index">C</span>
+                <h3>Problem-Solving</h3>
+                <p>Breaking complex challenges into simple, maintainable systems with clear visual structure.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION (High-contrast Charcoal Band) -->
+    <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <div class="section-kicker">
+            <span class="section-num">02</span>
+            <span class="mono-label">TECHNICAL TOOLKIT</span>
+          </div>
+          <div class="section-header-split">
+            <h2 class="section-title" id="skills-heading">
+              Core languages &amp; technologies I build with.
+            </h2>
+            <p class="section-subtitle">
+              A focused stack covering modern web interfaces, logic automation, and cross-platform
+              mobile applications.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-list" role="list">
+          <!-- HTML -->
+          <article class="skill-row reveal" role="listitem">
+            <div class="skill-id mono-label">01</div>
+            <div class="skill-identity">
+              <div class="skill-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M8 7L3 12L8 17M16 7L21 12L16 17M13.5 5L10.5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-name">HTML</h3>
+                <span class="skill-category mono-label">STRUCTURE &amp; SEMANTICS</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Accessible document architecture, semantic landmarks, SEO-friendly markup, and clean
+              DOM structure.
+            </p>
+            <div class="skill-tag-wrap">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">A11y</span>
+            </div>
+          </article>
+
+          <!-- CSS -->
+          <article class="skill-row reveal" role="listitem">
+            <div class="skill-id mono-label">02</div>
+            <div class="skill-identity">
+              <div class="skill-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="7" height="7" stroke="currentColor" stroke-width="1.6" />
+                  <rect x="13" y="4" width="7" height="16" stroke="currentColor" stroke-width="1.6" />
+                  <rect x="4" y="13" width="7" height="7" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-name">CSS</h3>
+                <span class="skill-category mono-label">LAYOUT &amp; VISUAL SYSTEMS</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Responsive CSS Grid &amp; Flexbox layouts, custom properties, fluid typography, and
+              purposeful micro-transitions.
+            </p>
+            <div class="skill-tag-wrap">
+              <span class="skill-pill">Grid / Flex</span>
+              <span class="skill-pill">Responsive</span>
+            </div>
+          </article>
+
+          <!-- JavaScript -->
+          <article class="skill-row reveal" role="listitem">
+            <div class="skill-id mono-label">03</div>
+            <div class="skill-identity">
+              <div class="skill-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M12 8V12L15 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-name">JavaScript</h3>
+                <span class="skill-category mono-label">INTERACTIVITY &amp; LOGIC</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Modern ES6+ client-side engineering, DOM orchestration, state management, and smooth
+              interactive user flows.
+            </p>
+            <div class="skill-tag-wrap">
+              <span class="skill-pill">ES6+</span>
+              <span class="skill-pill">DOM APIs</span>
+            </div>
+          </article>
+
+          <!-- Python -->
+          <article class="skill-row reveal" role="listitem">
+            <div class="skill-id mono-label">04</div>
+            <div class="skill-identity">
+              <div class="skill-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M5 7H14V12H10V17H19" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  <circle cx="5" cy="7" r="2" fill="currentColor" />
+                  <circle cx="19" cy="17" r="2" fill="currentColor" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-name">Python</h3>
+                <span class="skill-category mono-label">PROGRAMMING &amp; AUTOMATION</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Algorithmic problem-solving, clean backend scripting, rapid prototyping, and data
+              handling workflows.
+            </p>
+            <div class="skill-tag-wrap">
+              <span class="skill-pill">Scripting</span>
+              <span class="skill-pill">Logic</span>
+            </div>
+          </article>
+
+          <!-- Flutter -->
+          <article class="skill-row reveal" role="listitem">
+            <div class="skill-id mono-label">05</div>
+            <div class="skill-identity">
+              <div class="skill-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="3" width="10" height="18" rx="1.5" stroke="currentColor" stroke-width="1.6" />
+                  <line x1="10" y1="18" x2="14" y2="18" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-name">Flutter</h3>
+                <span class="skill-category mono-label">CROSS-PLATFORM MOBILE</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Building cohesive, responsive multi-platform mobile interfaces with Dart and reusable
+              widget architectures.
+            </p>
+            <div class="skill-tag-wrap">
+              <span class="skill-pill">Dart</span>
+              <span class="skill-pill">Mobile UI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-num">03</span>
+            <span class="mono-label">SELECTED WORK</span>
+          </div>
+          <div class="section-header-split">
+            <h2 class="section-title" id="projects-heading">
+              Projects &amp; product concepts in motion.
+            </h2>
+            <p class="section-subtitle">
+              From early-stage platform architecture to refined front-end craft. Click any card to
+              inspect the concept brief.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Project 1: Job Kata -->
+          <article class="project-card project-card-featured reveal" data-project="job-kata">
+            <div class="project-visual project-visual-jobkata" aria-hidden="true">
+              <div class="visual-topbar">
+                <span class="mono-label">CONCEPT WIREFRAME // 01</span>
+                <span class="visual-badge">PLATFORM</span>
+              </div>
+              <!-- Bespoke editorial vector UI schematic -->
+              <svg class="project-svg" viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="20" width="480" height="240" fill="#141413" stroke="#2D2D2A" stroke-width="1" />
+                <!-- Header bar -->
+                <line x1="20" y1="56" x2="500" y2="56" stroke="#2D2D2A" stroke-width="1" />
+                <circle cx="42" cy="38" r="5" fill="#FF4D00" />
+                <rect x="58" y="34" width="68" height="8" fill="#F4F2ED" />
+                <rect x="406" y="32" width="74" height="12" stroke="#5A5853" stroke-width="1" />
+                <!-- Left sidebar network nodes -->
+                <rect x="38" y="76" width="136" height="164" stroke="#2D2D2A" stroke-width="1" />
+                <rect x="52" y="92" width="80" height="8" fill="#F4F2ED" fill-opacity="0.85" />
+                <rect x="52" y="108" width="104" height="5" fill="#5A5853" />
+                <circle cx="72" cy="164" r="14" stroke="#FF4D00" stroke-width="1.5" />
+                <circle cx="132" cy="144" r="10" stroke="#F4F2ED" stroke-opacity="0.6" stroke-width="1.2" />
+                <circle cx="136" cy="196" r="10" stroke="#F4F2ED" stroke-opacity="0.6" stroke-width="1.2" />
+                <line x1="85" y1="159" x2="122" y2="147" stroke="#FF4D00" stroke-width="1.2" stroke-dasharray="3 3" />
+                <line x1="85" y1="170" x2="126" y2="193" stroke="#F4F2ED" stroke-opacity="0.4" stroke-width="1.2" />
+                <!-- Right opportunity cards -->
+                <rect x="192" y="76" width="290" height="74" stroke="#F4F2ED" stroke-opacity="0.28" stroke-width="1" />
+                <rect x="208" y="92" width="110" height="9" fill="#F4F2ED" />
+                <rect x="208" y="109" width="170" height="5" fill="#A8A49B" />
+                <rect x="412" y="92" width="54" height="20" fill="#FF4D00" />
+                <rect x="208" y="126" width="52" height="12" stroke="#5A5853" stroke-width="1" />
+                <rect x="268" y="126" width="52" height="12" stroke="#5A5853" stroke-width="1" />
+
+                <rect x="192" y="166" width="290" height="74" stroke="#2D2D2A" stroke-width="1" />
+                <rect x="208" y="182" width="136" height="9" fill="#F4F2ED" fill-opacity="0.7" />
+                <rect x="208" y="199" width="150" height="5" fill="#5A5853" />
+                <rect x="412" y="182" width="54" height="20" stroke="#F4F2ED" stroke-opacity="0.4" stroke-width="1" />
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="mono-label">01 / CONCEPT ARCHITECTURE</span>
+                <span class="project-status status-concept">In Concept</span>
+              </div>
+              <h3 class="project-title">Job Kata</h3>
+              <p class="project-summary">
+                A modern job discovery and professional networking platform concept designed to make
+                connecting talent with opportunities faster, clearer, and more merit-driven.
+              </p>
+              <div class="project-tags">
+                <span>Product Concept</span>
+                <span>UI Architecture</span>
+                <span>Networking</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-link-btn" data-open-project="job-kata">
+                  <span>Inspect Concept</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Personal Portfolio -->
+          <article class="project-card reveal" data-project="personal-portfolio">
+            <div class="project-visual project-visual-portfolio" aria-hidden="true">
+              <div class="visual-topbar">
+                <span class="mono-label">LIVE BUILD // 02</span>
+                <span class="visual-badge visual-badge-live">SHIPPED</span>
+              </div>
+              <svg class="project-svg" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="18" y="18" width="384" height="184" fill="#F4F2ED" stroke="#141413" stroke-opacity="0.2" stroke-width="1" />
+                <line x1="18" y1="48" x2="402" y2="48" stroke="#141413" stroke-opacity="0.16" stroke-width="1" />
+                <rect x="34" y="30" width="56" height="6" fill="#141413" />
+                <circle cx="380" cy="33" r="4" fill="#FF4D00" />
+                <!-- Editorial grid preview -->
+                <rect x="34" y="68" width="160" height="16" fill="#141413" />
+                <rect x="34" y="92" width="124" height="16" fill="#141413" />
+                <rect x="34" y="122" width="144" height="5" fill="#5A5853" />
+                <rect x="34" y="133" width="118" height="5" fill="#5A5853" />
+                <rect x="34" y="156" width="68" height="22" fill="#FF4D00" />
+                <rect x="110" y="156" width="68" height="22" stroke="#141413" stroke-width="1.2" />
+                <!-- Right geometric preview -->
+                <rect x="242" y="68" width="136" height="114" stroke="#141413" stroke-opacity="0.25" stroke-width="1" />
+                <circle cx="310" cy="125" r="38" stroke="#141413" stroke-width="1.2" stroke-dasharray="6 4" />
+                <circle cx="310" cy="125" r="10" fill="#FF4D00" />
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="mono-label">02 / WEB ENGINEERING</span>
+                <span class="project-status status-live">Live</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio</h3>
+              <p class="project-summary">
+                This editorial portfolio &mdash; built from scratch using pure HTML, CSS, and
+                JavaScript with Swiss-grid discipline, responsive typography, and zero frameworks.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS Grid</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-link-btn" data-open-project="personal-portfolio">
+                  <span>View Architecture</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Future Projects -->
+          <article class="project-card project-card-upcoming reveal" data-project="future-projects">
+            <div class="project-visual project-visual-future" aria-hidden="true">
+              <div class="visual-topbar">
+                <span class="mono-label">IN THE LAB // 03</span>
+                <span class="visual-badge">UPCOMING</span>
+              </div>
+              <svg class="project-svg" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="diagonal-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                    <line x1="0" y1="0" x2="0" y2="10" stroke="#141413" stroke-opacity="0.1" stroke-width="1" />
+                  </pattern>
+                </defs>
+                <rect x="18" y="18" width="384" height="184" fill="url(#diagonal-hatch)" stroke="#141413" stroke-opacity="0.25" stroke-dasharray="6 4" stroke-width="1" />
+                <line x1="210" y1="42" x2="210" y2="178" stroke="#141413" stroke-opacity="0.2" stroke-width="1" />
+                <line x1="120" y1="110" x2="300" y2="110" stroke="#141413" stroke-opacity="0.2" stroke-width="1" />
+                <circle cx="210" cy="110" r="32" fill="#EAE6DF" stroke="#141413" stroke-width="1.2" />
+                <path d="M210 96V124M196 110H224" stroke="#FF4D00" stroke-width="1.8" stroke-linecap="square" />
+                <text x="34" y="184" fill="#5A5853" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="0.12em">
+                  NEXT RELEASE: PYTHON &amp; FLUTTER EXPERIMENTS
+                </text>
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="mono-label">03 / UPCOMING WORK</span>
+                <span class="project-status status-lab">In Progress</span>
+              </div>
+              <h3 class="project-title">Future Projects</h3>
+              <p class="project-summary">
+                A dedicated space for upcoming experiments in Python automation, Flutter mobile
+                applications, and new entrepreneurial ideas currently taking shape.
+              </p>
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Flutter</span>
+                <span>R&amp;D</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-link-btn" data-open-project="future-projects">
+                  <span>What&rsquo;s Next</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-num">04</span>
+            <span class="mono-label">CONTACT</span>
+          </div>
+          <h2 class="section-title contact-title" id="contact-heading">
+            Let&rsquo;s build something<br />
+            worth talking about<span class="accent-dot">.</span>
+          </h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Email & Social Links -->
+          <div class="contact-channels reveal">
+            <p class="contact-lead">
+              Whether you have a project idea, want to collaborate on a startup concept, or just
+              want to connect &mdash; my inbox is open.
+            </p>
+
+            <!-- Interactive Email Box -->
+            <div class="email-card">
+              <div class="email-card-top">
+                <span class="mono-label">DIRECT EMAIL</span>
+                <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+              </div>
+              <div class="email-card-main">
+                <a href="mailto:aarushkhadka35@gmail.com" class="email-address" id="email-text">
+                  aarushkhadka35@gmail.com
+                </a>
+                <div class="email-buttons">
+                  <button
+                    type="button"
+                    class="btn-inline"
+                    id="copy-email-btn"
+                    aria-label="Copy email address aarushkhadka35@gmail.com"
+                  >
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <rect x="7" y="7" width="9" height="9" stroke="currentColor" stroke-width="1.5" />
+                      <path d="M13 7V4H4V13H7" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                    <span>Copy</span>
+                  </button>
+                  <a href="mailto:aarushkhadka35@gmail.com" class="btn-inline btn-inline-accent">
+                    <span>Email</span>
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Social Rows -->
+            <div class="social-list" aria-label="Social media profiles">
+              <a
+                href="https://github.com/aarushkhadka"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-row"
+              >
+                <div class="social-left">
+                  <span class="mono-label">GH</span>
+                  <span class="social-name">GitHub</span>
+                </div>
+                <div class="social-right">
+                  <span class="social-handle">@aarushkhadka</span>
+                  <span class="social-arrow" aria-hidden="true">&nearr;</span>
+                </div>
+              </a>
+
+              <a
+                href="https://linkedin.com/in/aarushkhadka"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-row"
+              >
+                <div class="social-left">
+                  <span class="mono-label">IN</span>
+                  <span class="social-name">LinkedIn</span>
+                </div>
+                <div class="social-right">
+                  <span class="social-handle">/in/aarushkhadka</span>
+                  <span class="social-arrow" aria-hidden="true">&nearr;</span>
+                </div>
+              </a>
+
+              <a
+                href="https://x.com/aarushkhadka"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-row"
+              >
+                <div class="social-left">
+                  <span class="mono-label">X</span>
+                  <span class="social-name">X (Twitter)</span>
+                </div>
+                <div class="social-right">
+                  <span class="social-handle">@aarushkhadka</span>
+                  <span class="social-arrow" aria-hidden="true">&nearr;</span>
+                </div>
+              </a>
+
+              <a
+                href="https://instagram.com/aarushkhadka"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-row"
+              >
+                <div class="social-left">
+                  <span class="mono-label">IG</span>
+                  <span class="social-name">Instagram</span>
+                </div>
+                <div class="social-right">
+                  <span class="social-handle">@aarushkhadka</span>
+                  <span class="social-arrow" aria-hidden="true">&nearr;</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Quick Message Form -->
+          <div class="contact-form-wrap reveal">
+            <div class="form-header">
+              <span class="mono-label">SEND A NOTE</span>
+              <span class="mono-label">RESPONSE &lt; 24H</span>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="sender-name">Your Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Alex Rivera"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sender-email">Email Address</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  placeholder="alex@company.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about your idea, project, or question..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Send Message</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 10H15M15 10L10.5 5.5M15 10L10.5 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">AARUSH KHADKA</span>
+        <span class="footer-copy">&copy; 2026 &mdash; Designed &amp; coded with intention.</span>
+      </div>
+      <div class="footer-right">
+        <span class="mono-label">HTML / CSS / JS</span>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+          <span>Back to top</span>
+          <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span class="mono-label" id="modal-kicker">PROJECT BRIEF</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <span>Close</span>
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-status-row">
+          <h3 class="modal-title" id="modal-title"></h3>
+          <span class="project-status" id="modal-status"></span>
+        </div>
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-details-grid">
+          <div class="modal-detail-box">
+            <span class="mono-label">FOCUS</span>
+            <p id="modal-focus"></p>
+          </div>
+          <div class="modal-detail-box">
+            <span class="mono-label">STACK &amp; DIRECTION</span>
+            <p id="modal-stack"></p>
+          </div>
+        </div>
+        <div class="modal-highlights">
+          <span class="mono-label">KEY HIGHLIGHTS</span>
+          <ul id="modal-list"></ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-primary" id="modal-cta">
+          <span>Discuss This Project</span>
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 10H15M15 10L10.5 5.5M15 10L10.5 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
